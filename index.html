@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy 30th Birthday Engineer Abdub ❤️</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 20px;
+      background:
+      linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.95)),
+      url("photo.jpg");
+      background-size:cover;
+      background-position:center;
+      text-align:center;
+      position:relative;
+    }
+
+    .overlay{
+      max-width:900px;
+    }
+
+    h1{
+      font-size:4rem;
+      color:#38bdf8;
+      margin-bottom:10px;
+      animation: glow 2s infinite alternate;
+    }
+
+    h2{
+      font-size:2rem;
+      margin-bottom:25px;
+      color:#e2e8f0;
+    }
+
+    .age{
+      color:#facc15;
+      font-size:5rem;
+      font-weight:bold;
+    }
+
+    .message{
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.1);
+      padding:30px;
+      border-radius:20px;
+      backdrop-filter: blur(10px);
+      line-height:1.9;
+      font-size:1.1rem;
+      margin-top:30px;
+    }
+
+    .engineering{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:70px 10%;
+      background:#111827;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      border:1px solid #334155;
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#38bdf8;
+      box-shadow:0 0 20px rgba(56,189,248,0.3);
+    }
+
+    .card h3{
+      color:#38bdf8;
+      margin-bottom:15px;
+      font-size:1.5rem;
+    }
+
+    .gallery{
+      padding:70px 10%;
+      text-align:center;
+      background:#0f172a;
+    }
+
+    .gallery h2{
+      margin-bottom:40px;
+      color:#38bdf8;
+    }
+
+    .photos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .photos img{
+      width:100%;
+      border-radius:20px;
+      height:400px;
+      object-fit:cover;
+      transition:0.4s;
+      border:3px solid transparent;
+    }
+
+    .photos img:hover{
+      transform:scale(1.03);
+      border-color:#38bdf8;
+    }
+
+    .footer{
+      text-align:center;
+      padding:40px;
+      background:#020617;
+      color:#94a3b8;
+    }
+
+    .heart{
+      color:red;
+    }
+
+    .gear{
+      position:absolute;
+      width:120px;
+      opacity:0.08;
+      animation: rotate 20s linear infinite;
+    }
+
+    .gear1{
+      top:40px;
+      left:40px;
+    }
+
+    .gear2{
+      bottom:50px;
+      right:50px;
+    }
+
+    @keyframes glow{
+      from{
+        text-shadow:0 0 10px #38bdf8;
+      }
+      to{
+        text-shadow:0 0 25px #38bdf8;
+      }
+    }
+
+    @keyframes rotate{
+      from{
+        transform:rotate(0deg);
+      }
+      to{
+        transform:rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="overlay">
+    <h1>Happy Birthday Engineer Abdub ❤️</h1>
+    <div class="age">30</div>
+    <h2>Built with Love, Precision & Endless Admiration</h2>
+
+    <div class="message">
+      To the smartest man I know,<br><br>
+
+      Watching you solve problems, build dreams, and move through life with
+      intelligence and kindness makes me admire you even more every day.
+      Your mind is incredible, but your heart is what makes you truly special.<br><br>
+
+      Just like every great engineer, you turn challenges into solutions 
+      and somehow you’ve also managed to turn ordinary moments into my
+      favorite memories.<br><br>
+
+      As you turn 30 today, I hope this new chapter brings you success,
+      happiness, peace, and all the beautiful things you deserve.<br><br>
+
+      
+
+      I love you endlessly <span class="heart">♥</span>
+    </div>
+  </div>
+</section>
+
+<section class="engineering">
+  <div class="card">
+    <h3>⚙ Precision</h3>
+    <p>Every engineer understands detail  and you handle life brilliantly.</p>
+  </div>
+
+  <div class="card">
+    <h3>🔩 Strength</h3>
+    <p>Your resilience inspires everyone around you every single day.</p>
+  </div>
+
+  <div class="card">
+    <h3>🚀 Innovation</h3>
+    <p>Your ambition and ideas remind me how special you truly are.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Our Favorite Moments 📸</h2>
+
+  <div class="photos">
+    <img src="karura.JPG" alt="">
+    <img src="watch.jpg" alt="">
+    <img src="first pic.JPG" alt="">
+    
+    
+  </div>
+</section>
+
+<section class="footer">
+  Made with love for the best, smartest and funniest Eng ❤️
+</section>
+
+</body>
+</html>
